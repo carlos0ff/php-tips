@@ -1,0 +1,72 @@
+
+# Composer
+vendor/
+composer.phar
+auth.json
+
+# Environment
+.env
+.env.*
+!.env.example
+
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# Cache and Temporary Files
+cache/
+.cache/
+tmp/
+temp/
+*.tmp
+
+# Logs
+logs/
+*.log
+
+# Testing and Coverage
+.phpunit.cache/
+.phpunit.result.cache
+coverage/
+.php-cs-fixer.cache
+.phpstan.cache
+
+# Operating Systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local Database Files
+*.sqlite
+*.sqlite3
+*.db
+
+# Backup Files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Build and Distribution
+dist/
+build/
+
+
+# Local Configuration
+config.local.php
+config.secret.php
+
+# PHP Development Server
+.php-server.pid
