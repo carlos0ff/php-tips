@@ -2,23 +2,32 @@
 
 ![PHP](https://img.shields.io/badge/PHP-8.4-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Composer](https://img.shields.io/badge/Composer-Dependency_Manager-885630?style=for-the-badge&logo=composer&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+![UpInside](https://img.shields.io/badge/UpInside-PHP_Tips-orange?style=for-the-badge)
 
 ## Sobre o projeto
 
-Projeto desenvolvido durante os estudos da série **PHP Tips**, da **UpInside Treinamentos**, com foco na configuração do ambiente de desenvolvimento PHP, gerenciamento de dependências com Composer e carregamento automático de arquivos.
+Projeto desenvolvido durante os estudos da série **PHP Tips**, da **UpInside Treinamentos**, com foco nos fundamentos do Composer, gerenciamento de dependências, configuração da IDE e carregamento automático de arquivos em PHP.
 
-## Objetivos
+## Videoaula
 
-- Conhecer o Composer e suas funcionalidades.
-- Configurar o ambiente de desenvolvimento PHP.
-- Compreender o gerenciamento de dependências.
-- Configurar o autoload do Composer.
-- Trabalhar com constantes de configuração.
-- Organizar a estrutura inicial de um projeto PHP.
-- Utilizar o servidor de desenvolvimento nativo do PHP.
+**PHP TIPS #001 — Conhecendo o Composer e Configurando IDE**
 
-## Tecnologias
+[![PHP Tips #001](https://img.youtube.com/vi/Zl1ZgfM9rSQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=Zl1ZgfM9rSQ&list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
+
+[![YouTube](https://img.shields.io/badge/YouTube-Assistir_videoaula-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=Zl1ZgfM9rSQ&list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
+
+## Conteúdo estudado
+
+- Configuração do ambiente de desenvolvimento PHP.
+- Inicialização de projetos com Composer.
+- Gerenciamento de dependências.
+- Configuração do `composer.json`.
+- Carregamento automático de arquivos.
+- Definição de constantes de configuração.
+- Organização da estrutura do projeto.
+- Versionamento com Git e GitHub.
+
+## Tecnologias utilizadas
 
 - PHP 8.4
 - Composer
@@ -35,59 +44,26 @@ composer-setup/
 └── index.php
 ```
 
-## Pré-requisitos
-
-- PHP 8.4
-- Composer
-- Git
-
 ## Instalação e execução
-
-Clone o repositório:
 
 ```bash
 git clone https://github.com/carlos0ff/php-tips.git
-```
 
-Acesse o diretório do projeto:
-
-```bash
 cd php-tips/composer-setup
-```
 
-Instale as dependências:
-
-```bash
 composer install
-```
 
-Gere o autoload:
-
-```bash
 composer dump-autoload
-```
 
-Inicie o servidor de desenvolvimento:
-
-```bash
 php -S localhost:8000
 ```
 
 Acesse: http://localhost:8000
 
-## Conteúdo estudado
-
-- Inicialização de projetos com `composer init`.
-- Configuração do arquivo `composer.json`.
-- Carregamento automático de arquivos com `autoload.files`.
-- Definição de constantes utilizando `define()`.
-- Inclusão do autoload no ponto de entrada da aplicação.
-- Organização e versionamento de código.
-
 ## Referências
 
-- [PHP Tips #001 — Conhecendo o Composer e configurando IDE](https://www.youtube.com/watch?v=Zl1ZgfM9rSQ)
-- [Playlist PHP Tips — UpInside Treinamentos](https://www.youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
+- [Videoaula PHP Tips #001](https://www.youtube.com/watch?v=Zl1ZgfM9rSQ&list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
+- [Playlist completa — PHP Tips](https://www.youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
 - [Documentação oficial do PHP](https://www.php.net/docs.php)
 - [Documentação oficial do Composer](https://getcomposer.org/doc/)
 
@@ -95,10 +71,8 @@ Acesse: http://localhost:8000
 
 **José Carlos da Silva Júnior**
 
-Desenvolvido para fins educacionais e aprimoramento dos conhecimentos em PHP.
-
-[GitHub — carlos0ff](https://github.com/carlos0ff)
+[![GitHub](https://img.shields.io/badge/GitHub-carlos0ff-181717?style=for-the-badge&logo=github)](https://github.com/carlos0ff)
 
 ---
 
-Projeto de estudo independente baseado no conteúdo educacional da UpInside Treinamentos.
+Projeto desenvolvido exclusivamente para fins educacionais, baseado na série PHP Tips da UpInside Treinamentos.
