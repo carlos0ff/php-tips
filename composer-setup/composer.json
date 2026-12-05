@@ -1,18 +1,31 @@
 {
-    "name": "carlos0ff/composer-setup",
-    "description": "PHP Tips #001 - Composer and IDE setup",
-    "type": "project",
-    "license": "MIT",
-    "autoload": {
-        "psr-4": {
-            "Carlos0ff\\ComposerSetup\\": "src/"
-        }
+  "name": "carlos0ff/composer-setup",
+  "description": "PHP Tips #001 - Composer and IDE setup",
+  "minimum-stability": "stable",
+  "type": "project",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "App\\": "system/"
     },
-    "authors": [
-        {
-            "name": "José Carlos"
-        }
-    ],
-    "minimum-stability": "stable",
-    "require": {}
+    "files": [
+      "config/app.php"
+    ]
+  },
+  "authors": [
+    {
+      "name": "José Carlos",
+      "homepage": "carlos0ff.dev",
+      "email": "carlosiilva66@gmail.com",
+      "role": "Developer"
+    }
+  ],
+  "require": {
+    "php": "^8.4"
+  },
+  "config": {
+    "vendor-dir": "vendor",
+    "optimize-autoloader": true,
+    "sort-packages": true
+  }
 }
