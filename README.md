@@ -1,10 +1,14 @@
-# PHP Tips — UpInside Treinamentos
+<p align="center">
+  <img src="assets/php-tips.png" alt="PHP Tips — UpInside Treinamentos" width="320">
+</p>
 
-![PHP](https://img.shields.io/badge/PHP-8.4-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Status](https://img.shields.io/badge/Status-In_Progress-yellow?style=for-the-badge)
+<div align="center">
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-8.4-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=white">
+  <img alt="Composer" src="https://img.shields.io/badge/Composer-885630?style=for-the-badge&amp;logo=composer&amp;logoColor=white">
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white">
+  <img alt="Status" src="https://img.shields.io/badge/Status-In_Progress-yellow?style=for-the-badge">
+</div>
 
 ## Sobre o repositório
 
@@ -16,11 +20,17 @@ Cada episódio possui seu próprio diretório, contendo código-fonte, configura
 
 ## Playlist oficial
 
-[![PHP Tips — UpInside Treinamentos](https://img.youtube.com/vi/Zl1ZgfM9rSQ/maxresdefault.jpg)](https://youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d&si=EM0hBGozIdy4dcvw)
+<p align="center">
+  <a href="https://youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d&amp;si=EM0hBGozIdy4dcvw"><img src="https://img.youtube.com/vi/Zl1ZgfM9rSQ/maxresdefault.jpg" alt="PHP Tips — UpInside Treinamentos"></a>
+</p>
 
-[![YouTube](https://img.shields.io/badge/YouTube-Assistir_playlist_completa-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d&si=EM0hBGozIdy4dcvw)
+<p align="center">
+  <a href="https://youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d&amp;si=EM0hBGozIdy4dcvw"><img src="https://img.shields.io/badge/YouTube-Assistir_playlist_completa-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube"></a>
+</p>
 
-**Produção:** UpInside Treinamentos.
+<p align="center">
+    <strong>Produção:</strong> UpInside Treinamentos.
+</p>
 
 ## Objetivos
 
