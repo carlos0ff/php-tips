@@ -6,26 +6,18 @@
   "license": "MIT",
   "autoload": {
     "psr-4": {
-      "App\\": "system/"
+      "Source\\": "source/"
     },
     "files": [
-      "config/app.php"
+      "source/Config.php"
     ]
-  },
-  "authors": [
-    {
-      "name": "José Carlos",
-      "homepage": "carlos0ff.dev",
-      "email": "carlosiilva66@gmail.com",
-      "role": "Developer"
-    }
-  ],
-  "require": {
-    "php": "^8.4"
   },
   "config": {
     "vendor-dir": "vendor",
     "optimize-autoloader": true,
     "sort-packages": true
+  },
+  "require": {
+    "php": "^8.4"
   }
 }

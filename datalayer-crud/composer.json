@@ -1,0 +1,20 @@
+{
+    "name": "carlos0ff/datalayer-crud",
+    "description": "CRUD with CoffeeCode DataLayer",
+    "minimum-stability": "stable",
+    "license": "MIT",
+      "config": {
+    "vendor-dir": "vendor"
+  },
+  "autoload": {
+    "psr-4": {
+      "Source\\": "source/"
+    },
+    "files": [
+      "source/Config.php"
+    ]
+  },
+  "require": {
+    "coffeecode/datalayer": "2.0.*"
+  }
+}
