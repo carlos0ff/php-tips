@@ -43,7 +43,6 @@ class Email
         $this->mail->Username = MAIL["user"];
         $this->mail->Password = MAIL["passwd"];
 
-        
     }
 
     /**
