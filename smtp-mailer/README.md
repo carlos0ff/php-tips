@@ -2,14 +2,14 @@
 
 ![PHP](https://img.shields.io/badge/PHP-8.4-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Composer](https://img.shields.io/badge/Composer-Dependency_Manager-885630?style=for-the-badge&logo=composer&logoColor=white)
-![PHPMailer](https://img.shields.io/badge/PHPMailer-7.x-2E7D32?style=for-the-badge)
+![PHPMailer](https://img.shields.io/badge/PHPMailer-6.0.7-2E7D32?style=for-the-badge)
 ![UpInside](https://img.shields.io/badge/UpInside-PHP_Tips-orange?style=for-the-badge)
 
 ## Sobre o projeto
 
 Projeto desenvolvido durante os estudos da série **PHP Tips**, da **UpInside Treinamentos**, com foco no envio de e-mails autenticados via SMTP utilizando a biblioteca **PHPMailer**.
 
-A aplicação encapsula o PHPMailer em uma classe `Email` com interface fluente (`add()`, `attach()`, `send()` e `error()`), lê as credenciais do servidor SMTP a partir de um arquivo `.env` e monta o corpo da mensagem com um template HTML responsivo.
+O código segue o original da aula ([johnatadavi/phptips — ep03](https://github.com/johnatadavi/phptips/tree/master/ep03)): uma classe `Email` que encapsula o PHPMailer com interface fluente (`add()`, `attach()`, `send()` e `error()`).
 
 ## Videoaula
 
@@ -23,20 +23,18 @@ A aplicação encapsula o PHPMailer em uma classe `Email` com interface fluente 
 
 - Instalação do PHPMailer com Composer.
 - Configuração de um servidor SMTP autenticado (host, porta, usuário e senha).
-- Criptografia da conexão com STARTTLS na porta 587.
-- Criação de uma classe de suporte para encapsular o PHPMailer.
+- Conexão criptografada com STARTTLS na porta 587.
+- Classe de suporte para encapsular o PHPMailer.
 - Métodos encadeados (interface fluente) retornando `$this`.
 - Envio de mensagens em HTML com codificação UTF-8.
 - Adição de anexos ao e-mail.
 - Tratamento de erros com exceções.
-- Separação das credenciais do código-fonte com arquivo `.env`.
-- Templates HTML profissionais para e-mail.
 
 ## Tecnologias utilizadas
 
 - PHP 8.4
 - Composer
-- PHPMailer 7
+- PHPMailer 6.0.7
 - SMTP (Gmail)
 - Git
 - GitHub
@@ -45,15 +43,14 @@ A aplicação encapsula o PHPMailer em uma classe `Email` com interface fluente 
 
 ```text
 smtp-mailer/
+├── files/
+│   ├── 01.png               # Anexos de exemplo
+│   └── 02.png
 ├── source/
-│   ├── Config.php           # Lê o .env e define a constante MAIL
+│   ├── Config.php           # Constante MAIL com os dados do servidor SMTP
 │   └── Support/
-│       ├── Email.php        # Classe que encapsula o PHPMailer
-│       └── Template.php     # Renderiza templates HTML com {{variaveis}}
-├── templates/
-│   └── email.html           # Template HTML do e-mail
+│       └── Email.php        # Classe que encapsula o PHPMailer
 ├── vendor/
-├── .env.example             # Modelo das credenciais SMTP
 ├── composer.json
 └── index.php                # Exemplo de envio
 ```
@@ -66,19 +63,19 @@ git clone https://github.com/carlos0ff/php-tips.git
 cd php-tips/smtp-mailer
 
 composer install
-
-cp .env.example .env
 ```
 
-Preencha o `.env` com os dados do seu servidor SMTP:
+Preencha `source/Config.php` com os dados do seu servidor SMTP:
 
-```dotenv
-MAIL_HOST=smtp.gmail.com
-MAIL_PORT=587
-MAIL_USER=seu-email@gmail.com
-MAIL_PASSWD=sua-senha-de-app-de-16-letras
-MAIL_FROM_NAME="Seu Nome"
-MAIL_FROM_EMAIL=seu-email@gmail.com
+```php
+define("MAIL", [
+    "host" => "smtp.gmail.com",
+    "port" => "587",
+    "user" => "seu-email@gmail.com",
+    "passwd" => "sua-senha-de-app",
+    "from_name" => "Seu Nome",
+    "from_email" => "seu-email@gmail.com"
+]);
 ```
 
 Ajuste o destinatário em `index.php` e execute:
@@ -87,49 +84,41 @@ Ajuste o destinatário em `index.php` e execute:
 php index.php
 ```
 
-> **Gmail:** o Gmail não aceita a senha normal da conta via SMTP. Ative a verificação em duas etapas e gere uma **senha de app** (16 letras) em [myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords). Use essa senha em `MAIL_PASSWD`.
+> **Gmail:** o Gmail não aceita a senha normal da conta via SMTP. Ative a verificação em duas etapas e gere uma **senha de app** (16 letras) em [myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords).
 
-> **Segurança:** o arquivo `.env` está no `.gitignore` e nunca deve ser versionado.
+> **Segurança:** não faça commit do `Config.php` com a sua senha preenchida.
 
 ## Exemplo de uso
 
 ```php
 use Source\Support\Email;
-use Source\Support\Template;
-
-$body = Template::render(__DIR__ . "/templates/email.html", [
-    "subject"     => "Bem-vindo ao PHP Tips!",
-    "preheader"   => "Seu cadastro foi confirmado.",
-    "brand"       => "PHP Tips",
-    "title"       => "Seu cadastro foi confirmado",
-    "name"        => "Fulano",
-    "content"     => "<p>Que bom ter você por aqui!</p>",
-    "button_text" => "Acessar a playlist",
-    "button_url"  => "https://www.youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d",
-    "sender"      => MAIL["from_name"],
-]);
 
 $email = new Email();
 
-$email->add("Bem-vindo ao PHP Tips!", $body, "Fulano", "fulano@exemplo.com")
-    ->attach("files/arquivo.pdf", "Arquivo.pdf")
-    ->send();
+$email->add(
+    "Hello World!",
+    "<h1>GG test email!</h1>É bom ter funcionado.",
+    "Nome do destinatário",
+    "destinatario@exemplo.com"
+)->attach(
+    "files/01.png",
+    "GGPHP"
+)->send();
 
-if ($email->error()) {
+if (!$email->error()) {
+    var_dump(true);
+} else {
     echo $email->error()->getMessage();
 }
 ```
 
-Os valores do template são escapados com `htmlspecialchars`, exceto `content`, que aceita HTML.
-
 ## Referências
 
 - [Videoaula PHP Tips #003](https://www.youtube.com/watch?v=VOYnS_1qA8w&list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
+- [Código original da aula — ep03](https://github.com/johnatadavi/phptips/tree/master/ep03)
 - [Playlist completa — PHP Tips](https://www.youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
 - [PHPMailer no GitHub](https://github.com/PHPMailer/PHPMailer)
 - [Senhas de app do Google](https://support.google.com/accounts/answer/185833)
-- [Documentação oficial do PHP](https://www.php.net/docs.php)
-- [Documentação oficial do Composer](https://getcomposer.org/doc/)
 
 ## Autor
 

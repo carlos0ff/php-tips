@@ -48,15 +48,15 @@ Cada episódio possui seu próprio diretório, contendo código-fonte, configura
 
 ## Progresso dos estudos
 
-![Progress](https://img.shields.io/badge/Progresso_inicial-5%25-blue?style=flat-square)
-![Completed](https://img.shields.io/badge/Concluídos-1-success?style=flat-square)
-![Pending](https://img.shields.io/badge/Pendentes-19-lightgrey?style=flat-square)
+![Progress](https://img.shields.io/badge/Progresso_inicial-15%25-blue?style=flat-square)
+![Completed](https://img.shields.io/badge/Concluídos-3-success?style=flat-square)
+![Pending](https://img.shields.io/badge/Pendentes-17-lightgrey?style=flat-square)
 
 | Episódio | Conteúdo | Diretório | Status |
 |---|---|---|---|
 | #001 | Composer e configuração da IDE | [composer-setup](./composer-setup) | Concluído |
-| #002 | Data Layer e CRUD | `datalayer-crud` | Pendente |
-| #003 | Envio de e-mails com PHPMailer | `smtp-mailer` | Pendente |
+| #002 | Data Layer e CRUD | [datalayer-crud](./datalayer-crud) | Concluído |
+| #003 | Envio de e-mails com PHPMailer | [smtp-mailer](./smtp-mailer) | Concluído |
 | #004 | Router e arquitetura MVC | `mvc-router` | Pendente |
 | #005 | Blog e paginação | `blog-pagination` | Pendente |
 | #006 | Autenticação OAuth com Facebook | `facebook-oauth` | Pendente |

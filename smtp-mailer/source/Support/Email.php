@@ -1,30 +1,23 @@
 <?php
 
-namespace Source\Support;
 
-use PHPMailer\PHPMailer\PHPMailer;
+namespace Source\Support;
 
 use Exception;
 use stdClass;
+use PHPMailer\PHPMailer\PHPMailer;
 
-/**
- * Class Email
- * @package Source\Support
- */
 class Email
 {
-    /** @var \PHPMailer\PHPMailer\PHPMailer **/
-    private PHPMailer $mail;
+    /** @var PHPMailer */
+    private $mail;
 
-    /** @var Exception|null **/
-    private ?Exception $error = null;
+    /** @var stdClass */
+    private $data;
 
-    /** @var stdClass **/
-    private stdClass $data;
+    /** @var Exception */
+    private $error;
 
-    /**
-     * Email constructor.
-     */
     public function __construct()
     {
         $this->mail = new PHPMailer(true);
@@ -42,91 +35,50 @@ class Email
         $this->mail->Port = MAIL["port"];
         $this->mail->Username = MAIL["user"];
         $this->mail->Password = MAIL["passwd"];
-
     }
 
-    /**
-     * Add email data
-     * @param string $subject
-     * @param string $body
-     * @param string $recipientName
-     * @param string $recipientEmail
-     * @return Email
-     */
-    public function add(string $subject, string $body, string $recipientName, string $recipientEmail): Email
+    public function add(string $subject, string $body, string $recipient_name, string $recipient_email): Email
     {
         $this->data->subject = $subject;
         $this->data->body = $body;
-        $this->data->recipientName = $recipientName;
-        $this->data->recipientEmail = $recipientEmail;
-
+        $this->data->recipient_name = $recipient_name;
+        $this->data->recipient_email = $recipient_email;
         return $this;
     }
 
-    /**
-     * Attach a file to the email
-     * @param string $filePath
-     * @param string $fileName
-     * @return Email
-     */
     public function attach(string $filePath, string $fileName): Email
     {
         $this->data->attach[$filePath] = $fileName;
         return $this;
     }
 
-    /**
-     * Embed an inline image, referenced in the HTML as src="cid:{$cid}"
-     * @param string $filePath
-     * @param string $cid
-     * @return Email
-     */
-    public function embed(string $filePath, string $cid): Email
-    {
-        $this->data->embed[$cid] = $filePath;
-
-        return $this;
-    }
-
-    /**
-     * Send the email
-     * @param string $fromEmail
-     * @param string $fromName
-     * @return bool
-     */
-    public function send(string $fromEmail = MAIL["from_email"], string $fromName = MAIL["from_name"]): bool
+    // pubf
+    public function send(string $from_name = MAIL["from_name"], string $from_email = MAIL["from_email"]): bool
     {
         try {
             $this->mail->Subject = $this->data->subject;
             $this->mail->msgHTML($this->data->body);
-
-            $this->mail->addAddress($this->data->recipientEmail, $this->data->recipientName);
-            $this->mail->setFrom($fromEmail, $fromName);
+            $this->mail->addAddress($this->data->recipient_email, $this->data->recipient_name);
+            $this->mail->setFrom($from_email, $from_name);
 
             if (!empty($this->data->attach)) {
-                foreach ($this->data->attach as $filePath => $fileName) {
-                    $this->mail->addAttachment($filePath, $fileName);
-                }
-            }
-            if (!empty($this->data->embed)) {
-                foreach ($this->data->embed as $cid => $filePath) {
-                    $this->mail->addEmbeddedImage($filePath, $cid);
+                foreach ($this->data->attach as $path => $name) {
+                    $this->mail->addAttachment($path, $name);
                 }
             }
 
-            return $this->mail->send();
+            $this->mail->send();
+            return true;
         } catch (Exception $exception) {
             $this->error = $exception;
             return false;
         }
     }
 
-    /**
-     * Get the last error, if any
-     * @return Exception|null
-     */
+    // : ?Exception -> O retorno pode ser nulo ou um Exception
     public function error(): ?Exception
     {
         return $this->error;
     }
+
 }
