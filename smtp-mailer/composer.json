@@ -1,0 +1,16 @@
+{
+  "name": "carlos0ff/smtp-mailer",
+  "description": "SMTP email service with PHP and PHPMailer",
+  "require": {
+      "php": "^8.4",
+      "phpmailer/phpmailer": "^7.5"
+    },
+  "autoload": {
+    "psr-4": {
+      "Source\\": "source/"
+    },
+    "files": [
+      "source/Config.php"
+    ]
+  }
+}
