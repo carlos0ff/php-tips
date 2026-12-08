@@ -22,6 +22,7 @@ $body = Template::render(__DIR__ . "/templates/email.html", [
     "subject" => $subject,
     "preheader" => "Seu cadastro foi confirmado. Veja os próximos passos.",
     "brand" => "PHP Tips",
+    "logo" => "cid:logo",
     "title" => "Seu cadastro foi confirmado",
     "name" => $recipientName,
     "content" => "<p style=\"margin:0 0 16px 0;\">Que bom ter você por aqui! A partir de agora você recebe "
@@ -36,7 +37,8 @@ $body = Template::render(__DIR__ . "/templates/email.html", [
  * Add email data and send it
  *
  */
-$email->add($subject, $body, $recipientName, $recipientEmail);
+$email->add($subject, $body, $recipientName, $recipientEmail)
+    ->embed(__DIR__ . "/templates/logo.png", "logo");
 
 /**
  * Anexos opcionais: só entram se o arquivo existir na pasta files/

@@ -11,7 +11,7 @@
         body { margin: 0; padding: 0; width: 100% !important; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
         table { border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; }
         img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
-        a { color: #4f5b93; }
+        a { color: #7c3aed; }
         @media only screen and (max-width: 620px) {
             .container { width: 100% !important; }
             .px { padding-left: 24px !important; padding-right: 24px !important; }
@@ -33,21 +33,19 @@
 
                 <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px;">
 
-                    <!-- Marca -->
-                    <tr>
-                        <td align="left" style="padding:0 4px 16px 4px; font-family:'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:18px; font-weight:700; color:#1f2340; letter-spacing:-0.2px;">
-                            <span style="display:inline-block; width:10px; height:10px; border-radius:2px; background-color:#4f5b93; margin-right:8px; vertical-align:middle;"></span>{{brand}}
-                        </td>
-                    </tr>
-
                     <!-- Cartão -->
                     <tr>
                         <td style="background-color:#ffffff; border-radius:12px; border:1px solid #e3e6ee; overflow:hidden;">
                             <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
 
-                                <!-- Faixa superior -->
+                                <!-- Cabeçalho com o logotipo -->
                                 <tr>
-                                    <td style="height:6px; line-height:6px; font-size:0; background-color:#4f5b93; border-radius:12px 12px 0 0;">&nbsp;</td>
+                                    <td align="center" bgcolor="#120f24" style="background-color:#120f24; padding:36px 24px 32px 24px; border-radius:12px 12px 0 0;">
+                                        <img src="{{logo}}" width="280" alt="{{brand}}" style="display:block; width:280px; max-width:100%; height:auto; border:0; font-family:'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:22px; font-weight:700; color:#ffffff;">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="height:4px; line-height:4px; font-size:0; background-color:#7c3aed;">&nbsp;</td>
                                 </tr>
 
                                 <!-- Título -->
@@ -70,7 +68,7 @@
                                     <td class="px" align="left" style="padding:24px 48px 8px 48px;">
                                         <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn">
                                             <tr>
-                                                <td align="center" bgcolor="#4f5b93" style="border-radius:8px;">
+                                                <td align="center" bgcolor="#7c3aed" style="border-radius:8px;">
                                                     <a href="{{button_url}}" target="_blank" style="display:inline-block; padding:14px 28px; font-family:'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; font-weight:600; color:#ffffff; text-decoration:none; border-radius:8px;">{{button_text}}</a>
                                                 </td>
                                             </tr>

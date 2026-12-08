@@ -76,6 +76,19 @@ class Email
     }
 
     /**
+     * Embed an inline image, referenced in the HTML as src="cid:{$cid}"
+     * @param string $filePath
+     * @param string $cid
+     * @return Email
+     */
+    public function embed(string $filePath, string $cid): Email
+    {
+        $this->data->embed[$cid] = $filePath;
+
+        return $this;
+    }
+
+    /**
      * Send the email
      * @param string $fromEmail
      * @param string $fromName
@@ -95,6 +108,12 @@ class Email
                     $this->mail->addAttachment($filePath, $fileName);
                 }
             }
+            if (!empty($this->data->embed)) {
+                foreach ($this->data->embed as $cid => $filePath) {
+                    $this->mail->addEmbeddedImage($filePath, $cid);
+                }
+            }
+
             return $this->mail->send();
         } catch (Exception $exception) {
             $this->error = $exception;
