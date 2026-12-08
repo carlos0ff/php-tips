@@ -8,7 +8,12 @@ use Source\Support\Template;
 $email = new Email();
 
 $subject = "Bem-vindo ao PHP Tips!";
-$recipientName = "Johnata Davi";
+
+/**
+ * Destinatário de teste: o próprio remetente configurado no .env
+ */
+$recipientName = MAIL["from_name"];
+$recipientEmail = MAIL["from_email"];
 
 /**
  * Monta o corpo do e-mail a partir do template HTML
@@ -31,25 +36,26 @@ $body = Template::render(__DIR__ . "/templates/email.html", [
  * Add email data and send it
  *
  */
-$email->add(
-    $subject,
-    $body,
-    $recipientName,
-    "infojohnata@gmail.com"
-)->attach(
-    "files/01.png",
-    "GGPHP"
-)->attach(
-    "files/02.png",
-    "JPEG"
-)->send();
+$email->add($subject, $body, $recipientName, $recipientEmail);
 
-if (!$email->error()) {
-    var_dump(true);
-} else {
-    echo $email->error()->getMessage();
+/**
+ * Anexos opcionais: só entram se o arquivo existir na pasta files/
+ */
+$attachments = [
+    __DIR__ . "/files/01.png" => "GGPHP.png",
+    __DIR__ . "/files/02.png" => "JPEG.png",
+];
+
+foreach ($attachments as $filePath => $fileName) {
+    if (is_file($filePath)) {
+        $email->attach($filePath, $fileName);
+    }
 }
 
-/*echo "<pre>";
-var_dump($email);
-echo "</pre>";*/
+$email->send();
+
+if (!$email->error()) {
+    echo "<p>E-mail enviado com sucesso para <strong>" . htmlspecialchars($recipientEmail) . "</strong>.</p>";
+} else {
+    echo "<p>Erro ao enviar: " . htmlspecialchars($email->error()->getMessage()) . "</p>";
+}
