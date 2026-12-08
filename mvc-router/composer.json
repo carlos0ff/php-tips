@@ -1,0 +1,24 @@
+{
+  "name": "carlos0ff/mvc-router",
+  "description": "PHP Tips #004 - MVC com CoffeeCode Router",
+  "minimum-stability": "stable",
+  "type": "project",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Source\\": "source/"
+    },
+    "files": [
+      "source/Config.php"
+    ]
+  },
+  "config": {
+    "vendor-dir": "vendor",
+    "optimize-autoloader": true,
+    "sort-packages": true
+  },
+  "require": {
+    "php": "^8.4",
+    "coffeecode/router": "2.0.*"
+  }
+}
