@@ -75,9 +75,8 @@ Não possui vínculo comercial ou institucional com a UpInside Treinamentos.
 ## 📈 Progresso dos estudos
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Progresso&message=15%25&color=777BB4&labelColor=1f2328&style=for-the-badge" alt="Progresso: 15%">
-  <img src="https://img.shields.io/static/v1?label=Conclu%C3%ADdos&message=3&color=3fb950&labelColor=1f2328&style=for-the-badge" alt="Concluídos: 3">
-  <img src="https://img.shields.io/static/v1?label=Em%20andamento&message=1&color=e3b341&labelColor=1f2328&style=for-the-badge" alt="Em andamento: 1">
+  <img src="https://img.shields.io/static/v1?label=Progresso&message=20%25&color=777BB4&labelColor=1f2328&style=for-the-badge" alt="Progresso: 20%">
+  <img src="https://img.shields.io/static/v1?label=Conclu%C3%ADdos&message=4&color=3fb950&labelColor=1f2328&style=for-the-badge" alt="Concluídos: 4">
   <img src="https://img.shields.io/static/v1?label=Pendentes&message=16&color=8b949e&labelColor=1f2328&style=for-the-badge" alt="Pendentes: 16">
 </p>
 
@@ -86,7 +85,7 @@ Não possui vínculo comercial ou institucional com a UpInside Treinamentos.
 | #001 | Composer e configuração da IDE | [composer-setup](./composer-setup) | ✅ Concluído |
 | #002 | Data Layer e CRUD | [datalayer-crud](./datalayer-crud) | ✅ Concluído |
 | #003 | Envio de e-mails com PHPMailer | [smtp-mailer](./smtp-mailer) | ✅ Concluído |
-| #004 | Router e arquitetura MVC | [mvc-router](./mvc-router) | 🚧 Em andamento |
+| #004 | Router e arquitetura MVC | [mvc-router](./mvc-router) | ✅ Concluído |
 | #005 | Blog e paginação | `blog-pagination` | ⏳ Pendente |
 | #006 | Autenticação OAuth com Facebook | `facebook-oauth` | ⏳ Pendente |
 | #007 | Arquitetura MVC | `mvc-architecture` | ⏳ Pendente |
