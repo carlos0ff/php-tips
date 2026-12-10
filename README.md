@@ -38,10 +38,6 @@ Cada episódio possui seu próprio diretório, contendo código-fonte, configura
 
 ## 🙏 Créditos
 
-<p align="center">
-  <img src="assets/php-tips.png" alt="PHP Tips — UpInside Treinamentos" width="260">
-</p>
-
 Todos os créditos pelo conteúdo educacional original da série **PHP Tips** pertencem à **UpInside Treinamentos** e aos seus respectivos autores e instrutores.
 
 Este repositório é uma iniciativa independente, criada exclusivamente para fins educacionais, documentação dos estudos, experimentação e aperfeiçoamento técnico.
