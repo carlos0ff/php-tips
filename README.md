@@ -25,7 +25,7 @@
   <a href="#-instalação-e-execução">Instalação</a> •
   <a href="#-padronização-de-commits">Commits</a> •
   <a href="#-créditos">Créditos</a> •
-  <a href="#autor-">Autor</a>
+  <a href="#autor">Autor</a>
 </p>
 
 ## 📖 Sobre o repositório
@@ -244,7 +244,7 @@ composer --version
 git --version
 ```
 
-## ⚙️ Instalação e execução
+## 🔧 Instalação e execução
 
 ### 1. Clone o repositório
 
@@ -345,6 +345,8 @@ Mais do que aprender a utilizar ferramentas e frameworks, o objetivo é entender
 - [MariaDB Documentation](https://mariadb.com/docs/)
 - [Git Documentation](https://git-scm.com/doc)
 - [Conventional Commits](https://www.conventionalcommits.org/)
+
+<a id="autor"></a>
 
 ## Autor 👨‍💻
 
