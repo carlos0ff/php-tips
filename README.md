@@ -2,6 +2,12 @@
   <img src="assets/php-tips.png" alt="PHP Tips — UpInside Treinamentos" width="320">
 </p>
 
+<p align="center">
+  <a href="https://github.com/carlos0ff"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-carlos0ff-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://www.php.net/"><img alt="PHP" src="https://img.shields.io/badge/PHP-Developer-777BB4?style=for-the-badge&logo=php&logoColor=white"></a>
+  <a href="https://laravel.com/"><img alt="Laravel" src="https://img.shields.io/badge/Laravel-Developer-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"></a>
+</p>
+
 <div align="center">
   <img alt="PHP" src="https://img.shields.io/badge/PHP-8.4-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=white">
   <img alt="Composer" src="https://img.shields.io/badge/Composer-885630?style=for-the-badge&amp;logo=composer&amp;logoColor=white">
@@ -17,6 +23,14 @@ Este repositório reúne estudos, exercícios, experimentos e projetos práticos
 A proposta é aprofundar os conhecimentos em PHP puro, explorando o funcionamento da linguagem, bibliotecas, ferramentas, arquitetura de software, padrões de projeto, segurança e boas práticas de desenvolvimento web.
 
 Cada episódio possui seu próprio diretório, contendo código-fonte, configurações, dependências e documentação específica.
+
+## Créditos
+
+Todos os créditos pelo conteúdo educacional original da série **PHP Tips** pertencem à **UpInside Treinamentos** e aos seus respectivos autores e instrutores.
+
+Este repositório é uma iniciativa independente, criada exclusivamente para fins educacionais, documentação dos estudos, experimentação e aperfeiçoamento técnico.
+
+Não possui vínculo comercial ou institucional com a UpInside Treinamentos.
 
 ## Playlist oficial
 
@@ -50,14 +64,15 @@ Cada episódio possui seu próprio diretório, contendo código-fonte, configura
 
 ![Progress](https://img.shields.io/badge/Progresso_inicial-15%25-blue?style=flat-square)
 ![Completed](https://img.shields.io/badge/Concluídos-3-success?style=flat-square)
-![Pending](https://img.shields.io/badge/Pendentes-17-lightgrey?style=flat-square)
+![In progress](https://img.shields.io/badge/Em_andamento-1-yellow?style=flat-square)
+![Pending](https://img.shields.io/badge/Pendentes-16-lightgrey?style=flat-square)
 
 | Episódio | Conteúdo | Diretório | Status |
 |---|---|---|---|
 | #001 | Composer e configuração da IDE | [composer-setup](./composer-setup) | Concluído |
 | #002 | Data Layer e CRUD | [datalayer-crud](./datalayer-crud) | Concluído |
 | #003 | Envio de e-mails com PHPMailer | [smtp-mailer](./smtp-mailer) | Concluído |
-| #004 | Router e arquitetura MVC | `mvc-router` | Pendente |
+| #004 | Router e arquitetura MVC | [mvc-router](./mvc-router) | Em andamento |
 | #005 | Blog e paginação | `blog-pagination` | Pendente |
 | #006 | Autenticação OAuth com Facebook | `facebook-oauth` | Pendente |
 | #007 | Arquitetura MVC | `mvc-architecture` | Pendente |
@@ -313,23 +328,12 @@ Mais do que aprender a utilizar ferramentas e frameworks, o objetivo é entender
 - [Git Documentation](https://git-scm.com/doc)
 - [Conventional Commits](https://www.conventionalcommits.org/)
 
-## Autor
+## Autor 👨‍💻
 
-**José Carlos da Silva Júnior**
+| [<img src="https://avatars.githubusercontent.com/u/49466705?s=115" width="115" /><br /><sub>@carlos0ff</sub>](https://github.com/carlos0ff) |
+|:-:|
 
-Estudante de Ciência da Computação, com foco em desenvolvimento de software, PHP, Laravel, arquitetura de aplicações web e tecnologias backend.
-
-[![GitHub](https://img.shields.io/badge/GitHub-carlos0ff-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/carlos0ff)
-[![PHP](https://img.shields.io/badge/PHP-Developer-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
-[![Laravel](https://img.shields.io/badge/Laravel-Developer-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com/)
-
-## Créditos
-
-Todos os créditos pelo conteúdo educacional original da série **PHP Tips** pertencem à **UpInside Treinamentos** e aos seus respectivos autores e instrutores.
-
-Este repositório é uma iniciativa independente, criada exclusivamente para fins educacionais, documentação dos estudos, experimentação e aperfeiçoamento técnico.
-
-Não possui vínculo comercial ou institucional com a UpInside Treinamentos.
+**José Carlos da Silva Júnior**: estudante de Ciência da Computação, com foco em desenvolvimento de software, PHP, Laravel, arquitetura de aplicações web e tecnologias backend.
 
 ---
 
