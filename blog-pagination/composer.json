@@ -1,0 +1,25 @@
+{
+  "name": "carlos0ff/blog-pagination",
+  "description": "PHP Tips #005 - Blog com paginação usando CoffeeCode Paginator e DataLayer",
+  "minimum-stability": "stable",
+  "type": "project",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Source\\": "source/"
+    },
+    "files": [
+      "source/Config.php"
+    ]
+  },
+  "config": {
+    "vendor-dir": "vendor",
+    "optimize-autoloader": true,
+    "sort-packages": true
+  },
+  "require": {
+    "php": "^8.4",
+    "coffeecode/datalayer": "2.0.*",
+    "coffeecode/paginator": "2.0.*"
+  }
+}
