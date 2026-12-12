@@ -1,41 +1,57 @@
 <?php
 
-/**
- * O autoload do Composer já carrega o source/Config.php (ver "files" no composer.json)
- */
-require __DIR__ . "/vendor/autoload.php";
+require __DIR__."/vendor/autoload.php";
 
 use CoffeeCode\Router\Router;
 
-$router = new Router(ROOT);
+$router = new Router(URL_BASE, "@");
 
 /**
  * Controllers
  */
 $router->namespace("Source\App");
+
+/*
+ * WEB
+ */
 $router->group(null);
+$router->get("/", "Web@home");
+$router->get("/{filter}/{page}", "Web@home");
 
-/**
- * Rota de teste de debugging
+/*
+ * Blog
  */
-$router->get("/debug", function ($data) {
-    echo "<h1>Debug</h1>";
-    echo "<pre>";
-    var_dump($data);
-    echo "</pre>";
-});
+$router->group("blog");
+$router->get("/", "Web@blog");
+$router->get("/{post_uri}", "Web@post");
+$router->get("/categoria/{cat_uri}", "Web@category");
 
-/**
- * Erros
+/*
+ * Contato
  */
-$router->group("ops");
-$router->get("/{errcode}", "WebController:error", "web.error");
+$router->group("contato");
+$router->get("/", "Web@contact");
+$router->post("/", "Web@contact");
+$router->delete("/", "Web@contact");
+// Regras dinâmicas sempre acima das regras fixas
+$router->get("/{sector}", "Web@contact");
+$router->get("/suporte", "Web@support");
 
-/**
- * Executa a rota e, se não encontrar, redireciona para a página de erro
+/*
+ * ADMIN
  */
+$router->group("admin");
+$router->get("/", "Admin@home");
+
+/*
+ * ERROS
+ */
+$router->group("ooops");
+$router->get("/{errcode}", "Web@error");
+
+
 $router->dispatch();
 
-if ($router->error()) {
-    $router->redirect("web.error", ["errcode" => $router->error()]);
+if($router->error()){
+    $router->redirect("/ooops/{$router->error()}");
 }
