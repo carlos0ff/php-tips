@@ -14,9 +14,11 @@ Projeto desenvolvido durante os estudos da série **PHP Tips**, da **UpInside Tr
 
 ## Videoaula
 
-**PHP TIPS #005 — Blog e paginação**
+**PHP TIPS #005 — Gerando blog com paginação de resultados**
 
-[![YouTube](https://img.shields.io/badge/YouTube-Assistir_na_playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
+[![PHP Tips #005](https://img.youtube.com/vi/2Ei8cQyp1hY/maxresdefault.jpg)](https://www.youtube.com/watch?v=2Ei8cQyp1hY&list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
+
+[![YouTube](https://img.shields.io/badge/YouTube-Assistir_videoaula-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=2Ei8cQyp1hY&list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
 
 ## Conteúdo estudado
 
@@ -74,6 +76,7 @@ const DATA_LAYER_CONFIG = [
 
 ## Referências
 
+- [Videoaula PHP Tips #005](https://www.youtube.com/watch?v=2Ei8cQyp1hY&list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
 - [Playlist completa — PHP Tips](https://www.youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
 - [CoffeeCode Paginator no GitHub](https://github.com/robsonvleite/paginator)
 - [CoffeeCode DataLayer no GitHub](https://github.com/robsonvleite/datalayer)

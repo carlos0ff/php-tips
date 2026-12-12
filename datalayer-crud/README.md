@@ -12,9 +12,11 @@ Projeto desenvolvido durante os estudos da série **PHP Tips**, da **UpInside Tr
 
 ## Videoaula
 
-**PHP TIPS #002 — Data Layer e CRUD**
+**PHP TIPS #002 — CRUD do jeito certo: abstração de banco de dados com Data Layer**
 
-[![YouTube](https://img.shields.io/badge/YouTube-Assistir_na_playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
+[![PHP Tips #002](https://img.youtube.com/vi/eD067TOeE-k/maxresdefault.jpg)](https://www.youtube.com/watch?v=eD067TOeE-k&list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
+
+[![YouTube](https://img.shields.io/badge/YouTube-Assistir_videoaula-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=eD067TOeE-k&list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
 
 ## Conteúdo estudado
 
@@ -103,6 +105,7 @@ $users = (new User())->find()->fetch(true);
 
 ## Referências
 
+- [Videoaula PHP Tips #002](https://www.youtube.com/watch?v=eD067TOeE-k&list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
 - [Playlist completa — PHP Tips](https://www.youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
 - [CoffeeCode DataLayer no GitHub](https://github.com/robsonvleite/datalayer)
 - [Documentação oficial do PHP — PDO](https://www.php.net/manual/pt_BR/book.pdo.php)
