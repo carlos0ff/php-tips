@@ -12,9 +12,11 @@ Projeto desenvolvido durante os estudos da série **PHP Tips**, da **UpInside Tr
 
 ## Videoaula
 
-**PHP TIPS #004 — Router e arquitetura MVC**
+**PHP TIPS #004 — Rotas, callbacks e estrutura MVC com Router**
 
-[![YouTube](https://img.shields.io/badge/YouTube-Assistir_na_playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
+[![PHP Tips #004](https://img.youtube.com/vi/_7yG_K8gFbI/maxresdefault.jpg)](https://www.youtube.com/watch?v=_7yG_K8gFbI&list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
+
+[![YouTube](https://img.shields.io/badge/YouTube-Assistir_videoaula-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=_7yG_K8gFbI&list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
 
 ## Conteúdo estudado
 
@@ -108,6 +110,7 @@ if ($router->error()) {
 
 ## Referências
 
+- [Videoaula PHP Tips #004](https://www.youtube.com/watch?v=_7yG_K8gFbI&list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
 - [Playlist completa — PHP Tips](https://www.youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d)
 - [CoffeeCode Router no GitHub](https://github.com/robsonvleite/router)
 - [Apache mod_rewrite](https://httpd.apache.org/docs/current/mod/mod_rewrite.html)
