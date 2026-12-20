@@ -6,16 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/carlos0ff"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-carlos0ff-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://www.php.net/"><img alt="PHP" src="https://img.shields.io/badge/PHP-Developer-777BB4?style=for-the-badge&logo=php&logoColor=white"></a>
-  <a href="https://laravel.com/"><img alt="Laravel" src="https://img.shields.io/badge/Laravel-Developer-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"></a>
-</p>
-
-<p align="center">
+   <img src="https://img.shields.io/static/v1?label=Linguagem&message=PHP&color=777BB4&labelColor=1f2328&style=for-the-badge&logo=php" alt="Linguagem: PHP">
   <a href="https://github.com/carlos0ff/php-tips/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
   <a href="https://github.com/carlos0ff/php-tips/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
   <a href="https://github.com/carlos0ff/php-tips/issues"><img src="https://img.shields.io/github/issues/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
-  <img src="https://img.shields.io/static/v1?label=Linguagem&message=PHP&color=777BB4&labelColor=1f2328&style=for-the-badge&logo=php" alt="Linguagem: PHP">
 </p>
 
 <p align="center">
