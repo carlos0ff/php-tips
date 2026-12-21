@@ -28,6 +28,8 @@
   <a href="#créditos">Créditos</a>
 </p>
 
+> **Uso de IA** — Desenvolvo o código do projeto sem IA. Usei IA para criar as imagens e editar este README.
+
 ## Primeiros passos
 
 Este repositório reúne meus projetos de estudo da série **PHP Tips**, da **UpInside Treinamentos**. Cada episódio tem sua própria pasta e suas próprias dependências. Execute o Composer dentro do exemplo escolhido.
