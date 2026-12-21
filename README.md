@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  Exemplos práticos da série PHP Tips da UpInside.
+</p>
+
+<p align="center">
   <a href="https://github.com/carlos0ff/php-tips/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
   <a href="https://github.com/carlos0ff/php-tips/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
   <a href="https://github.com/carlos0ff/php-tips/issues"><img src="https://img.shields.io/github/issues/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
