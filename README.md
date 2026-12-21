@@ -1,12 +1,8 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./.github/wordmark-dark.svg">
-    <img src="./.github/wordmark.svg" width="540" alt="PHP Tips">
+    <img src="./.github/wordmark.svg" width="540" alt="PHP Tips — Exemplos da série PHP Tips da UpInside">
   </picture>
-</p>
-
-<p align="center">
-  Exemplos práticos da série PHP Tips da UpInside.
 </p>
 
 <p align="center">
