@@ -1,72 +1,40 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/php-tips-banner-dark.png">
-    <img src="./.github/php-tips-banner.png" alt="PHP Tips: PHP puro, do Composer ao MVC, um projeto por episódio">
-  </picture>
+  <img src="./.github/php-tips-banner.svg" width="100%" alt="PHP Tips — PHP puro, do Composer ao MVC">
 </p>
 
 <p align="center">
-   <img src="https://img.shields.io/static/v1?label=Linguagem&message=PHP&color=777BB4&labelColor=1f2328&style=for-the-badge&logo=php" alt="Linguagem: PHP">
-  <a href="https://github.com/carlos0ff/php-tips/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
-  <a href="https://github.com/carlos0ff/php-tips/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
-  <a href="https://github.com/carlos0ff/php-tips/issues"><img src="https://img.shields.io/github/issues/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
+  <a href="https://github.com/carlos0ff/php-tips/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/php-tips?style=for-the-badge&labelColor=1f2328&label=Stars&logo=github&logoColor=white&color=e3b341" alt="Stars"></a>
+  <a href="https://github.com/carlos0ff/php-tips/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/php-tips?style=for-the-badge&labelColor=1f2328&label=Forks&logo=git&logoColor=F05032&color=2f81f7" alt="Forks"></a>
+  <a href="https://github.com/carlos0ff/php-tips/issues"><img src="https://img.shields.io/github/issues/carlos0ff/php-tips?style=for-the-badge&labelColor=1f2328&label=Issues&logo=github&logoColor=white&color=3fb950" alt="Issues"></a>
+  <a href="https://github.com/carlos0ff/php-tips/blob/main/composer-setup/composer.json"><img src="https://img.shields.io/badge/License-MIT-f0883e?style=for-the-badge&labelColor=1f2328&label=Exemplos&logo=opensourceinitiative&logoColor=26843e&color=f0883e" alt="Exemplos MIT"></a>
+  <a href="https://github.com/carlos0ff/php-tips/tree/main"><img src="https://img.shields.io/badge/Linguagem-PHP-777BB4?style=for-the-badge&labelColor=1f2328&label=Linguagem&logo=php&logoColor=9296CB&color=777BB4" alt="Linguagem PHP"></a>
 </p>
 
 <p align="center">
-  <a href="#-sobre-o-repositório">Sobre</a> •
-  <a href="#-progresso-dos-estudos">Progresso</a> •
-  <a href="#-tecnologias-e-ferramentas">Tecnologias</a> •
-  <a href="#-instalação-e-execução">Instalação</a> •
-  <a href="#-padronização-de-commits">Commits</a> •
-  <a href="#-créditos">Créditos</a> •
-  <a href="#autor">Autor</a>
-</p>
-
-## 📖 Sobre o repositório
-
-Este repositório reúne estudos, exercícios, experimentos e projetos práticos desenvolvidos durante a série **PHP Tips**, da **UpInside Treinamentos**.
-
-A proposta é aprofundar os conhecimentos em PHP puro, explorando o funcionamento da linguagem, bibliotecas, ferramentas, arquitetura de software, padrões de projeto, segurança e boas práticas de desenvolvimento web.
-
-Cada episódio possui seu próprio diretório, contendo código-fonte, configurações, dependências e documentação específica.
-
-## 🙏 Créditos
-
-Todos os créditos pelo conteúdo educacional original da série **PHP Tips** pertencem à **UpInside Treinamentos** e aos seus respectivos autores e instrutores.
-
-Este repositório é uma iniciativa independente, criada exclusivamente para fins educacionais, documentação dos estudos, experimentação e aperfeiçoamento técnico.
-
-Não possui vínculo comercial ou institucional com a UpInside Treinamentos.
-
-## ▶️ Playlist oficial
-
-<p align="center">
-  <a href="https://youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d&amp;si=EM0hBGozIdy4dcvw"><img src="https://img.youtube.com/vi/Zl1ZgfM9rSQ/maxresdefault.jpg" alt="PHP Tips — UpInside Treinamentos"></a>
+  <img src="https://img.shields.io/badge/PHP%208.4-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 8.4">
+  <img src="https://img.shields.io/badge/Composer-785437?style=for-the-badge&logo=composer&logoColor=white" alt="Composer">
+  <img src="https://img.shields.io/badge/MySQL-17668A?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB">
+  <img src="https://img.shields.io/badge/JavaScript-252831?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Git-DF4127?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
 <p align="center">
-  <a href="https://youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d&amp;si=EM0hBGozIdy4dcvw"><img src="https://img.shields.io/badge/YouTube-Assistir_playlist_completa-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube"></a>
+  <a href="#primeiros-passos">Primeiros passos</a> ·
+  <a href="#progresso-dos-estudos">Episódios</a> ·
+  <a href="#instalação-e-execução">Instalação</a> ·
+  <a href="#tecnologias-e-ferramentas">Tecnologias</a> ·
+  <a href="#playlist-oficial">Playlist</a> ·
+  <a href="#créditos">Créditos</a>
 </p>
 
-<p align="center">
-    <strong>Produção:</strong> UpInside Treinamentos.
-</p>
+## Primeiros passos
 
-## 🎯 Objetivos
+Este repositório reúne meus projetos de estudo da série **PHP Tips**, da **UpInside Treinamentos**. Cada episódio tem sua própria pasta e suas próprias dependências. Execute o Composer dentro do exemplo escolhido.
 
-- Aprimorar os conhecimentos em PHP puro.
-- Compreender o funcionamento interno das aplicações web.
-- Dominar o gerenciamento de dependências com Composer.
-- Aplicar os princípios da programação orientada a objetos.
-- Compreender padrões de projeto e arquitetura de software.
-- Desenvolver aplicações utilizando a arquitetura MVC.
-- Implementar integrações com serviços externos.
-- Aplicar boas práticas de segurança.
-- Desenvolver soluções sem depender exclusivamente de frameworks.
-- Consolidar os fundamentos utilizados por frameworks como Laravel.
-- Documentar a evolução dos estudos através do Git e GitHub.
+Comece pela [configuração do Composer](./composer-setup) e siga as [instruções de instalação](#instalação-e-execução). Para explorar um assunto específico, vá direto ao [CRUD com Data Layer](./datalayer-crud), ao [envio de e-mails com PHPMailer](./smtp-mailer) ou às [rotas com MVC](./mvc-router).
 
-## 📈 Progresso dos estudos
+## Progresso dos estudos
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Progresso&message=20%25&color=777BB4&labelColor=1f2328&style=for-the-badge" alt="Progresso: 20%">
@@ -99,7 +67,43 @@ Não possui vínculo comercial ou institucional com a UpInside Treinamentos.
 
 > O acompanhamento inicial contempla 20 episódios. Novos conteúdos serão adicionados conforme o avanço dos estudos.
 
-## 🧰 Tecnologias e ferramentas
+## Créditos
+
+Todos os créditos pelo conteúdo educacional original da série **PHP Tips** pertencem à **UpInside Treinamentos** e aos seus respectivos autores e instrutores.
+
+Este repositório é uma iniciativa independente, criada exclusivamente para fins educacionais, documentação dos estudos, experimentação e aperfeiçoamento técnico.
+
+Não possui vínculo comercial ou institucional com a UpInside Treinamentos.
+
+## Playlist oficial
+
+<p align="center">
+  <a href="https://youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d&amp;si=EM0hBGozIdy4dcvw"><img src="https://img.youtube.com/vi/Zl1ZgfM9rSQ/maxresdefault.jpg" alt="PHP Tips — UpInside Treinamentos"></a>
+</p>
+
+<p align="center">
+  <a href="https://youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d&amp;si=EM0hBGozIdy4dcvw"><img src="https://img.shields.io/badge/YouTube-Assistir_playlist_completa-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube"></a>
+</p>
+
+<p align="center">
+    <strong>Produção:</strong> UpInside Treinamentos.
+</p>
+
+## Objetivos
+
+- Aprimorar os conhecimentos em PHP puro.
+- Compreender o funcionamento interno das aplicações web.
+- Dominar o gerenciamento de dependências com Composer.
+- Aplicar os princípios da programação orientada a objetos.
+- Compreender padrões de projeto e arquitetura de software.
+- Desenvolver aplicações utilizando a arquitetura MVC.
+- Implementar integrações com serviços externos.
+- Aplicar boas práticas de segurança.
+- Desenvolver soluções sem depender exclusivamente de frameworks.
+- Consolidar os fundamentos utilizados por frameworks como Laravel.
+- Documentar a evolução dos estudos através do Git e GitHub.
+
+## Tecnologias e ferramentas
 
 | Tecnologia | Finalidade |
 |---|---|
@@ -114,7 +118,7 @@ Não possui vínculo comercial ou institucional com a UpInside Treinamentos.
 | Git | Controle de versão |
 | GitHub | Hospedagem e documentação do código |
 
-## 🧠 Conhecimentos abordados
+## Conhecimentos abordados
 
 ### Fundamentos do PHP
 
@@ -183,7 +187,7 @@ Não possui vínculo comercial ou institucional com a UpInside Treinamentos.
 - Ferramentas de minificação.
 - Integrações com serviços externos.
 
-## 🗂️ Estrutura planejada do repositório
+## Estrutura planejada do repositório
 
 ```text
 php-tips/
@@ -215,7 +219,7 @@ php-tips/
 
 Cada projeto será organizado de forma independente, permitindo sua instalação, execução e manutenção sem interferir nos demais episódios.
 
-## 📋 Pré-requisitos
+## Pré-requisitos
 
 Antes de iniciar, certifique-se de possuir as seguintes ferramentas instaladas:
 
@@ -233,7 +237,7 @@ composer --version
 git --version
 ```
 
-## 🔧 Instalação e execução
+## Instalação e execução
 
 ### 1. Clone o repositório
 
@@ -279,7 +283,7 @@ http://localhost:8000
 
 > Alguns projetos poderão exigir configurações adicionais, bancos de dados, variáveis de ambiente ou dependências específicas. Consulte o README de cada episódio.
 
-## 📝 Padronização de commits
+## Padronização de commits
 
 Este repositório utiliza a especificação **Conventional Commits** para manter um histórico de alterações organizado e compreensível.
 
@@ -309,7 +313,7 @@ git commit -m "refactor: improve application architecture"
 git commit -m "docs: update project documentation"
 ```
 
-## 💡 Filosofia de aprendizado
+## Filosofia de aprendizado
 
 A proposta deste repositório não é apenas reproduzir os códigos apresentados nas videoaulas, mas compreender os fundamentos, as decisões arquiteturais e os mecanismos que tornam possível o desenvolvimento de aplicações PHP.
 
@@ -322,7 +326,7 @@ Mais do que aprender a utilizar ferramentas e frameworks, o objetivo é entender
 - Refatorar continuamente.
 - Valorizar o aprendizado através da prática.
 
-## 📚 Documentações e referências
+## Documentações e referências
 
 - [UpInside Treinamentos](https://www.upinside.com.br/)
 - [Playlist oficial — PHP Tips](https://youtube.com/playlist?list=PLG-mONpa_CAI31j9Jf--S10-P4djFcM4d&si=EM0hBGozIdy4dcvw)
@@ -337,7 +341,7 @@ Mais do que aprender a utilizar ferramentas e frameworks, o objetivo é entender
 
 <a id="autor"></a>
 
-## Autor 👨‍💻
+## Autor
 
 | [<img src="https://avatars.githubusercontent.com/u/49466705?s=115" width="115" /><br /><sub>@carlos0ff</sub>](https://github.com/carlos0ff) |
 |:-:|
