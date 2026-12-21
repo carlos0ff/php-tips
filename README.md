@@ -1,38 +1,24 @@
 <p align="center">
-  <img src="./.github/php-tips-banner.svg" width="100%" alt="PHP Tips — PHP puro, do Composer ao MVC">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/wordmark-dark.svg">
+    <img src="./.github/wordmark.svg" width="540" alt="PHP Tips">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/carlos0ff/php-tips/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/php-tips?style=for-the-badge&labelColor=1f2328&label=Stars&logo=github&logoColor=white&color=e3b341" alt="Stars"></a>
-  <a href="https://github.com/carlos0ff/php-tips/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/php-tips?style=for-the-badge&labelColor=1f2328&label=Forks&logo=git&logoColor=F05032&color=2f81f7" alt="Forks"></a>
-  <a href="https://github.com/carlos0ff/php-tips/issues"><img src="https://img.shields.io/github/issues/carlos0ff/php-tips?style=for-the-badge&labelColor=1f2328&label=Issues&logo=github&logoColor=white&color=3fb950" alt="Issues"></a>
+  <a href="https://github.com/carlos0ff/php-tips/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
+  <a href="https://github.com/carlos0ff/php-tips/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
+  <a href="https://github.com/carlos0ff/php-tips/issues"><img src="https://img.shields.io/github/issues/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
   <a href="https://github.com/carlos0ff/php-tips/blob/main/composer-setup/composer.json"><img src="https://img.shields.io/badge/License-MIT-f0883e?style=for-the-badge&labelColor=1f2328&label=Exemplos&logo=opensourceinitiative&logoColor=26843e&color=f0883e" alt="Exemplos MIT"></a>
-  <a href="https://github.com/carlos0ff/php-tips/tree/main"><img src="https://img.shields.io/badge/Linguagem-PHP-777BB4?style=for-the-badge&labelColor=1f2328&label=Linguagem&logo=php&logoColor=9296CB&color=777BB4" alt="Linguagem PHP"></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PHP%208.4-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 8.4">
-  <img src="https://img.shields.io/badge/Composer-785437?style=for-the-badge&logo=composer&logoColor=white" alt="Composer">
-  <img src="https://img.shields.io/badge/MySQL-17668A?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB">
-  <img src="https://img.shields.io/badge/JavaScript-252831?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Git-DF4127?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-</p>
+# PHP Tips
 
-<p align="center">
-  <a href="#primeiros-passos">Primeiros passos</a> ·
-  <a href="#progresso-dos-estudos">Episódios</a> ·
-  <a href="#instalação-e-execução">Instalação</a> ·
-  <a href="#tecnologias-e-ferramentas">Tecnologias</a> ·
-  <a href="#playlist-oficial">Playlist</a> ·
-  <a href="#créditos">Créditos</a>
-</p>
+Este repositório reúne meus projetos de estudo da série **PHP Tips**, da **UpInside Treinamentos**. Cada episódio tem sua própria pasta e suas próprias dependências. Execute o Composer dentro do exemplo escolhido.
 
 > **Uso de IA** — Desenvolvo o código do projeto sem IA. Usei IA para criar as imagens e editar este README.
 
 ## Primeiros passos
-
-Este repositório reúne meus projetos de estudo da série **PHP Tips**, da **UpInside Treinamentos**. Cada episódio tem sua própria pasta e suas próprias dependências. Execute o Composer dentro do exemplo escolhido.
 
 Comece pela [configuração do Composer](./composer-setup) e siga as [instruções de instalação](#instalação-e-execução). Para explorar um assunto específico, vá direto ao [CRUD com Data Layer](./datalayer-crud), ao [envio de e-mails com PHPMailer](./smtp-mailer) ou às [rotas com MVC](./mvc-router).
 

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1070" height="240" viewBox="0 0 1070 240" role="img" aria-labelledby="title">
+  <title id="title">PHP TIPS</title>
+  <defs>
+    <path id="letter0" transform="translate(0 0)" pathLength="100" fill-rule="evenodd" clip-rule="evenodd" d="M0 152V14Q0 0 14 0H73C117 0 139 20 139 57C139 95 115 116 73 116H46V146Q46 160 32 160H8Q0 160 0 152ZM46 79H69C85 79 93 72 93 58C93 44 85 37 69 37H51Q46 37 46 42Z"/>
+    <path id="letter1" transform="translate(149 0)" pathLength="100" fill-rule="evenodd" clip-rule="evenodd" d="M0 152V14Q0 0 14 0H38Q46 0 46 8V59H98V14Q98 0 112 0H136Q144 0 144 8V146Q144 160 130 160H106Q98 160 98 152V100H46V146Q46 160 32 160H8Q0 160 0 152Z"/>
+    <path id="letter2" transform="translate(308 0)" pathLength="100" fill-rule="evenodd" clip-rule="evenodd" d="M0 152V14Q0 0 14 0H73C117 0 139 20 139 57C139 95 115 116 73 116H46V146Q46 160 32 160H8Q0 160 0 152ZM46 79H69C85 79 93 72 93 58C93 44 85 37 69 37H51Q46 37 46 42Z"/>
+    <path id="letter3" transform="translate(496 0)" pathLength="100" fill-rule="evenodd" clip-rule="evenodd" d="M0 32V14Q0 0 14 0H134Q142 0 142 8V26Q142 40 128 40H94V146Q94 160 80 160H56Q48 160 48 152V40H8Q0 40 0 32Z"/>
+    <path id="letter4" transform="translate(648 0)" pathLength="100" fill-rule="evenodd" clip-rule="evenodd" d="M0 152V71Q0 57 14 57H37Q45 57 45 65V146Q45 160 31 160H8Q0 160 0 152Z"/>
+    <path id="letter5" transform="translate(708 0)" pathLength="100" fill-rule="evenodd" clip-rule="evenodd" d="M0 152V14Q0 0 14 0H73C117 0 139 20 139 57C139 95 115 116 73 116H46V146Q46 160 32 160H8Q0 160 0 152ZM46 79H69C85 79 93 72 93 58C93 44 85 37 69 37H51Q46 37 46 42Z"/>
+    <path id="letter6" transform="translate(852 0)" pathLength="100" fill-rule="evenodd" clip-rule="evenodd" d="M132 14Q139 18 134 26L122 45Q118 51 111 47C97 39 81 34 65 34C53 34 47 38 47 44C47 52 55 54 81 60C117 68 137 81 137 110C137 144 110 163 68 163C42 163 17 156 0 143Q-6 138 -1 131L13 112Q17 106 24 110C39 121 55 126 72 126C85 126 92 122 92 115C92 108 84 105 59 99C23 91 2 80 2 50C2 18 28 -3 68 -3C94 -3 115 3 132 14Z"/>
+    <clipPath id="letters" clip-rule="evenodd">
+      <use xlink:href="#letter0"/>
+      <use xlink:href="#letter1"/>
+      <use xlink:href="#letter2"/>
+      <use xlink:href="#letter3"/>
+      <use xlink:href="#letter4"/>
+      <use xlink:href="#letter5"/>
+      <use xlink:href="#letter6"/>
+    </clipPath>
+    <linearGradient id="light">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".4" stop-color="white" stop-opacity=".17"/>
+      <stop offset=".56" stop-color="white" stop-opacity=".56"/>
+      <stop offset=".7" stop-color="white" stop-opacity=".21"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .letter { fill: currentColor; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    #shine, #echo { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .letter { animation: write 1s ease-out var(--delay) backwards; stroke-dasharray: 100 100; }
+      #dot { animation: land .74s .94s both, tap 6s 1.7s infinite; }
+      #echo { animation: ripple 6s 2.54s infinite; }
+      #shine { animation: sweep 6s 1.7s infinite; }
+    }
+    @keyframes write {
+      0% { opacity: 0; stroke-dashoffset: 100; fill-opacity: 0; transform: translate(-10px,18px) }
+      14% { opacity: 1 }
+      47% { fill-opacity: 0 }
+      68% { stroke-dashoffset: 0; transform: translateY(-2px) }
+      100% { fill-opacity: 1; transform: translateY(0) }
+    }
+    @keyframes land {
+      0% { opacity: 0; transform: translate(-38px,-32px) scale(.25); animation-timing-function: ease-in }
+      44% { opacity: 1; transform: translateY(15px) scale(1.17,.82); animation-timing-function: ease-out }
+      68% { transform: translateY(-11px) scale(.95,1.05); animation-timing-function: ease-in }
+      85% { transform: translateY(4px) scale(1.05,.95) }
+      100% { transform: none }
+    }
+    @keyframes sweep {
+      0% { opacity: 0; transform: translateX(-230px) }
+      4%, 18% { opacity: 1 }
+      22%, 100% { opacity: 0; transform: translateX(1150px) }
+    }
+    #shine { animation-timing-function: linear }
+    @keyframes tap {
+      0%, 11%, 21%, 100% { transform: none }
+      14% { transform: translateY(11px) scale(1.1,.88) }
+      17% { transform: translateY(-8px) scale(.97,1.04) }
+    }
+    @keyframes ripple {
+      0% { opacity: .65; transform: scale(.78) }
+      11%,100% { opacity: 0; transform: scale(1.85) }
+    }
+</style>
+  <g transform="translate(53 40) skewX(-9)">
+    <g class="letter" color="#574fbf" style="--delay:0ms"><use xlink:href="#letter0"/></g>
+    <g class="letter" color="#574fbf" style="--delay:80ms"><use xlink:href="#letter1"/></g>
+    <g class="letter" color="#574fbf" style="--delay:160ms"><use xlink:href="#letter2"/></g>
+    <g class="letter" color="#172039" style="--delay:300ms"><use xlink:href="#letter3"/></g>
+    <g class="letter" color="#172039" style="--delay:380ms"><use xlink:href="#letter4"/></g>
+    <g class="letter" color="#172039" style="--delay:460ms"><use xlink:href="#letter5"/></g>
+    <g class="letter" color="#172039" style="--delay:540ms"><use xlink:href="#letter6"/></g>
+    <g clip-path="url(#letters)">
+      <g id="shine"><rect x="-100" y="-12" width="200" height="190" transform="skewX(-15)" fill="url(#light)"/></g>
+    </g>
+    <g transform="translate(670.5 21)">
+      <circle id="echo" r="23" stroke="#FF974D" stroke-width="2" fill="none"/>
+      <circle id="dot" r="23" fill="#FF974D"/>
+    </g>
+</g></svg>
