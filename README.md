@@ -6,10 +6,16 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/PHP-555F99?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
   <a href="https://github.com/carlos0ff/php-tips/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
+  <img src="https://img.shields.io/badge/Composer-674D34?style=for-the-badge&logo=composer&logoColor=white" alt="Composer">
   <a href="https://github.com/carlos0ff/php-tips/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
+  <img src="https://img.shields.io/badge/MySQL-146281?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
   <a href="https://github.com/carlos0ff/php-tips/issues"><img src="https://img.shields.io/github/issues/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB">
   <a href="https://github.com/carlos0ff/php-tips/blob/main/composer-setup/composer.json"><img src="https://img.shields.io/badge/License-MIT-f0883e?style=for-the-badge&labelColor=1f2328&label=Exemplos&logo=opensourceinitiative&logoColor=26843e&color=f0883e" alt="Exemplos MIT"></a>
+  <img src="https://img.shields.io/badge/JavaScript-30363D?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Git-C53E24?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
 # PHP Tips
