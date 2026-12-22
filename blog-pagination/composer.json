@@ -20,6 +20,7 @@
   "require": {
     "php": "^8.4",
     "coffeecode/datalayer": "2.0.*",
-    "coffeecode/paginator": "2.0.*"
+    "coffeecode/paginator": "2.0.*",
+    "fakerphp/faker": "^1.24"
   }
 }
