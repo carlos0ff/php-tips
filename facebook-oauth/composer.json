@@ -1,0 +1,28 @@
+{
+  "name": "carlos0ff/facebook-oauth",
+  "description": "Login com Facebook usando o OAuth 2.0 Client",
+  "type": "project",
+  "keywords": ["php", "facebook", "oauth2", "login", "autenticacao"],
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Carlos",
+      "email": "seu-email@exemplo.com"
+    }
+  ],
+  "minimum-stability": "stable",
+  "config": {
+    "vendor-dir": "vendor"
+  },
+  "autoload": {
+    "psr-4": {
+      "Source\\": "source/"
+    },
+    "files": [
+      "source/Config.php"
+    ]
+  },
+  "require": {
+    "league/oauth2-facebook": "^2.3"
+  }
+}
