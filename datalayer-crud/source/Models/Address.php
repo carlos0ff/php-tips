@@ -10,9 +10,7 @@ use Source\Models\User;
  */
 class Address extends DataLayer
 {
-    /**
-     * Address constructor.
-     */
+    /** Address constructor. **/
     public function __construct()
     {
         parent::__construct("addresses", ["user_id"], "addr_id", true);

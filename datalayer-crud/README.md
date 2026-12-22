@@ -73,8 +73,8 @@ const DATA_LAYER_CONFIG = [
     "host" => "127.0.0.1",
     "port" => "3307",
     "dbname" => "datalayer_crud",
-    "username" => "dev",
-    "passwd" => "dev12345",
+    "username" => "developement",
+    "passwd" => "Php@8#K2",
     // ...
 ];
 ```

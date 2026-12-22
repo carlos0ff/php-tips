@@ -42,7 +42,7 @@ Comece pela [configuração do Composer](./composer-setup) e siga as [instruçõ
 | #002 | Data Layer e CRUD | [datalayer-crud](./datalayer-crud) | ✅ Concluído |
 | #003 | Envio de e-mails com PHPMailer | [smtp-mailer](./smtp-mailer) | ✅ Concluído |
 | #004 | Router e arquitetura MVC | [mvc-router](./mvc-router) | ✅ Concluído |
-| #005 | Blog e paginação | `blog-pagination` | ⏳ Pendente |
+| #005 | Blog e paginação | [blog-pagination](./blog-pagination) `blog-pagination` | ✅ Concluído |
 | #006 | Autenticação OAuth com Facebook | `facebook-oauth` | ⏳ Pendente |
 | #007 | Arquitetura MVC | `mvc-architecture` | ⏳ Pendente |
 | #008 | Manipulação e recorte de imagens | `image-cropper` | ⏳ Pendente |

@@ -9,9 +9,7 @@ use CoffeeCode\DataLayer\DataLayer;
  */
 class User extends DataLayer
 {
-    /**
-     * User constructor.
-     */
+    /** User constructor. **/
     public function __construct() {
         parent::__construct("users", ["first_name", "last_name"]);
     }
@@ -20,7 +18,7 @@ class User extends DataLayer
      * Returns all addresses associated with the user.
      * @return Address
      */
-    public function addresses()
+    public function addresses(): Address
     {
         return (new Address())->find("user_id = :user_id", "user_id={$this->id}")->fetch(true);
     }
